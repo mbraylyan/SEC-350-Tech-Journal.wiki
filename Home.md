@@ -1,1 +1,1 @@
-This is my (Max Braylyan's) Tech Journal for the work I'm currently doing in my SEC-350: Enterprise and Network Security Controls
+This is my (Max Braylyan's) Tech Journal for the work I'm currently doing in my SEC-350: Enterprise and Network Security Controls class.
